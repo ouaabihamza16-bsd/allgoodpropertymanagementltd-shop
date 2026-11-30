@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://allgoodpropertymanagementltd.shop/sitemap.xml
